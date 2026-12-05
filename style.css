@@ -1,0 +1,100 @@
+/* 全体の基本設定 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* やさしい色のグラデーション背景 */
+  background: linear-gradient(#e0f4ff, #fff7e0);
+  font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", sans-serif;
+  color: #3d2c29;
+  /* 長押しで文字選択やメニューが出ないようにする（子供の誤操作対策） */
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* ホーム画面：縦に並べて中央寄せ */
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 24px 16px;
+}
+
+/* キャラクター：ゆっくり上下にゆれる */
+.character {
+  text-align: center;
+  animation: yurayura 2.5s ease-in-out infinite;
+}
+
+.character svg {
+  max-width: 60vw;
+  height: auto;
+}
+
+@keyframes yurayura {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
+
+/* キャラクターのふきだし */
+.speech {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 12px 20px;
+  background: #fff;
+  border-radius: 24px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ボタンを縦に並べる */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 360px;
+}
+
+/* 大きなボタン（子供の指でも押しやすいよう、最低64px以上の高さ） */
+.big-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 88px;
+  padding: 16px;
+  border: none;
+  border-radius: 28px;
+  font-family: inherit;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #3d2c29;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+/* 押したときに少し沈む */
+.big-button:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15);
+}
+
+.big-button .icon {
+  font-size: 2.4rem;
+}
+
+.meal {
+  background: #ffb4a2;
+}
+
+.stamp {
+  background: #b5e48c;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <!-- スマホの画面幅に合わせて表示し、ピンチで拡大されないようにする -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>うんちアプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 画面1：ホーム -->
+  <main class="home">
+
+    <!-- キャラクター（仮）：まるい形のシンプルなキャラ -->
+    <div class="character" aria-label="キャラクター">
+      <svg viewBox="0 0 200 200" width="200" height="200" aria-hidden="true">
+        <!-- からだ -->
+        <circle cx="100" cy="105" r="80" fill="#ffd166" />
+        <!-- ほっぺ -->
+        <circle cx="55" cy="120" r="12" fill="#ff9aa2" />
+        <circle cx="145" cy="120" r="12" fill="#ff9aa2" />
+        <!-- め -->
+        <circle cx="72" cy="95" r="10" fill="#3d2c29" />
+        <circle cx="128" cy="95" r="10" fill="#3d2c29" />
+        <!-- くち（にっこり） -->
+        <path d="M80 125 Q100 145 120 125" stroke="#3d2c29" stroke-width="6" fill="none" stroke-linecap="round" />
+      </svg>
+      <p class="speech">やあ！ きょうも げんき？</p>
+    </div>
+
+    <!-- ボタン：今はまだ押しても何も起きない（ステップ2以降で動きをつける） -->
+    <div class="buttons">
+      <button class="big-button meal" type="button">
+        <span class="icon" aria-hidden="true">🍚</span>
+        <span>ごはん おわった</span>
+      </button>
+      <button class="big-button stamp" type="button">
+        <span class="icon" aria-hidden="true">⭐</span>
+        <span>スタンプちょう</span>
+      </button>
+    </div>
+
+  </main>
+</body>
+</html>
